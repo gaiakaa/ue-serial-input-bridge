@@ -32,6 +32,15 @@ Built on top of the open-source [SerialCOM Plugin](https://github.com/videofeedb
 
 ---
 
+### Blueprint Architecture
+
+| Core Component (`BPC_SerialReader`) | Gameplay Integration (`BP_FirstPersonCharacter`) |
+| :---: | :---: |
+| <img src="Docs/images/framing-router.png" alt="Serial Polling, Framing and Tag Routing" /> | <img src="Docs/images/character-bindings.png" alt="Character Event Dispatcher Bindings" /> |
+| <sub><strong>Framing & Tag Routing:</strong> Accumulates serial bytes, slices packets between <code>@</code> and <code>#</code>, and routes tags via <code>Switch on String</code>.</sub> | <sub><strong>Decoupled Gameplay Events:</strong> Binds typed Event Dispatchers directly to character movement, jumping, and sensor readout.</sub> |
+
+---
+
 ### Repository Structure
 
 | Path | Description |
